@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%23d95a2b' d='M32 6l7 16 17-3-10 13 11 10-18-2-3 18h-8l-3-18-18 2 11-10-10-13 17 3z'/%3E%3C/svg%3E"
+    />
+    <title>枫谷磨坊 · Maple Valley Mill</title>
+    <script type="module" crossorigin src="/maple-mill-web/assets/index-fDDM98ND.js"></script>
+    <link rel="stylesheet" crossorigin href="/maple-mill-web/assets/index-91Mvty2R.css">
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <div class="hud" id="hud">
+      <header class="title-card">
+        <h1>枫谷磨坊</h1>
+        <p class="subtitle">深秋溪谷微缩沙盒</p>
+      </header>
+
+      <div class="status-pill" id="status-pill" aria-live="polite">
+        <span class="status-dot" id="status-dot"></span>
+        <span id="status-text">水闸已关闭 · 静谧停磨</span>
+        <span class="rpm-readout" id="rpm-readout">0 RPM</span>
+      </div>
+
+      <nav class="camera-bar" aria-label="视角预设">
+        <button class="cam-btn active" data-cam="overview">全景</button>
+        <button class="cam-btn" data-cam="mechanism">近看传动</button>
+        <button class="cam-btn" data-cam="backside">绕到背面</button>
+      </nav>
+
+      <div class="controls-bar">
+        <button class="sluice-btn" id="sluice-btn" type="button">
+          <span class="sluice-icon" id="sluice-icon">⇪</span>
+          <span id="sluice-label">拉开水闸</span>
+        </button>
+        <p class="hint">拖拽旋转 · 滚轮拉近 · 点击木闸杆或按空格键开关水闸</p>
+      </div>
+    </div>
+
+  </body>
+</html>
